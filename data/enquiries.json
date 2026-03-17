@@ -1,0 +1,22 @@
+[
+  {
+    "id": "mmu9i06m",
+    "name": "Mama",
+    "phone": "1287361827345",
+    "email": "idklol#123kf",
+    "subject": "purchase",
+    "message": "i want to buy 10000000 guitars",
+    "timestamp": "2026-03-17T06:59:23.374Z",
+    "status": "new"
+  },
+  {
+    "id": "mmu95o90",
+    "name": "Ryaansh S",
+    "phone": "1233211233",
+    "email": "ryaanshme@gmail.com",
+    "subject": "repair",
+    "message": "i want my guitar repaired",
+    "timestamp": "2026-03-17T06:49:48.036Z",
+    "status": "new"
+  }
+]
